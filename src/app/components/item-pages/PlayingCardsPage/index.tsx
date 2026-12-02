@@ -977,6 +977,15 @@ const PlayingCardsPage: React.FunctionComponent<ItemPageProps> = ({className, it
             />
             <PlayingCard title="Ancient Egypt" x={1341} y={0} width={750} height={1044} imgs={playingCards11Imgs} />
             <PlayingCard title="Plastic cards" x={2091} y={0} width={674} height={1036} imgs={playingCards11Imgs} />
+            <PlayingCard
+              title="Moomin playing cards"
+              href="https://moomin.pl/products/standardowa-talia-kart-do-gry-moomin-25-puckator"
+              x={2767}
+              y={0}
+              width={754}
+              height={1050}
+              imgs={playingCards11Imgs}
+            />
 
             {/* unusual */}
             <PlayingCard
