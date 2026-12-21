@@ -986,6 +986,15 @@ const PlayingCardsPage: React.FunctionComponent<ItemPageProps> = ({className, it
               height={1050}
               imgs={playingCards11Imgs}
             />
+            <PlayingCard
+              title="Bicycle: Back to the Future"
+              href="https://benl.bicyclecards.com/product/bicycle-back-to-the-future/"
+              x={3517}
+              y={0}
+              width={747}
+              height={1046}
+              imgs={playingCards11Imgs}
+            />
 
             {/* unusual */}
             <PlayingCard
@@ -1041,7 +1050,16 @@ const PlayingCardsPage: React.FunctionComponent<ItemPageProps> = ({className, it
               x={2292}
               y={1232}
               width={663}
-              height={1204}
+              height={1190}
+              imgs={playingCardsXImgs}
+            />
+            <PlayingCard
+              href="https://www.horizonsmusic.co.uk/products/pink-floyd-pink-floyd-cassette-playing-cards"
+              title="Pink Floyd Playing Cards"
+              x={1972}
+              y={2427}
+              width={751}
+              height={1180}
               imgs={playingCardsXImgs}
             />
             <PlayingCard
