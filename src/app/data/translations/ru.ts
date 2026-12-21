@@ -535,8 +535,8 @@ export const ru: TranslatedStrings = {
       ${figure(video('xw6dIH7'), 'Кассиопея в Кракове, 2025')}
       ${figure(video('NH3eagx'), 'Lunatic Soul в Кракове, 2025 г.')}
       ${figure(video('FWiF6Kl'), 'Heroes Orchestra в Кракове, 2026 г.')}
-      ${figure(video('m6qSIrk'), 'Papa Roach в Катовице, 2026')}
-      ${figure(video('jWYuGBe'), 'Anneke van Giersbergen & Band + Lesoir в Кракове, 2026')}
+      ${figure(video('m6qSIrk'), `${a('https://www.setlist.fm/setlist/papa-roach/2026/spodek-katowice-poland-7b72ce3c.html', 'Papa Roach')} в Катовице, 2026`)}
+      ${figure(video('jWYuGBe'), `${a('https://www.setlist.fm/setlist/anneke-van-giersbergen/2026/hype-park-krakow-poland-53497759.html', 'Anneke van Giersbergen & Band')} + ${a('https://www.setlist.fm/setlist/lesoir/2026/hype-park-krakow-poland-637caa2b.html', 'Lesoir')} в Кракове, 2026`)}
     `,
   },
   Novopolotsk: {
