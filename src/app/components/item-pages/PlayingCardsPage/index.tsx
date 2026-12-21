@@ -51,6 +51,44 @@ const PlayingCardsPage: React.FunctionComponent<ItemPageProps> = ({className, it
         <p>{(item.data as Data).p1}</p>
         <Figure>
           <Container>
+            {/* unusual */}
+            <PlayingCard
+              href="http://a.trionfi.eu/WWPCM/decks02/d00435/d00435.htm"
+              title="Pokemon"
+              x={4239}
+              y={0}
+              width={418}
+              height={656}
+              imgs={playingCardsXImgs}
+            />
+            <PlayingCard
+              href="https://www.wopc.co.uk/russia/rokoko"
+              title="Рококо"
+              x={4167}
+              y={1449}
+              width={547}
+              height={836}
+              imgs={playingCardsXImgs}
+            />
+            <PlayingCard
+              href="https://dama-pik.com.ua/cards/russian-motifs/igralnye-karty-vysshiy-sort-russkiy-stil/"
+              title="Русский стиль"
+              x={3561}
+              y={1449}
+              width={605}
+              height={966}
+              imgs={playingCardsXImgs}
+            />
+            <PlayingCard
+              href="https://www.wopc.co.uk/russia/lubok-playing-cards"
+              title="Лубочные"
+              x={2956}
+              y={1449}
+              width={605}
+              height={966}
+              imgs={playingCardsXImgs}
+            />
+
             <PlayingCard
               href="https://playingarts.com/special"
               title="Playing Arts: Special Edition"
@@ -997,42 +1035,6 @@ const PlayingCardsPage: React.FunctionComponent<ItemPageProps> = ({className, it
             />
 
             {/* unusual */}
-            <PlayingCard
-              href="http://a.trionfi.eu/WWPCM/decks02/d00435/d00435.htm"
-              title="Pokemon"
-              x={4239}
-              y={0}
-              width={418}
-              height={656}
-              imgs={playingCardsXImgs}
-            />
-            <PlayingCard
-              href="https://www.wopc.co.uk/russia/rokoko"
-              title="Рококо"
-              x={4167}
-              y={1449}
-              width={547}
-              height={836}
-              imgs={playingCardsXImgs}
-            />
-            <PlayingCard
-              href="https://dama-pik.com.ua/cards/russian-motifs/igralnye-karty-vysshiy-sort-russkiy-stil/"
-              title="Русский стиль"
-              x={3561}
-              y={1449}
-              width={605}
-              height={966}
-              imgs={playingCardsXImgs}
-            />
-            <PlayingCard
-              href="https://www.wopc.co.uk/russia/lubok-playing-cards"
-              title="Лубочные"
-              x={2956}
-              y={1449}
-              width={605}
-              height={966}
-              imgs={playingCardsXImgs}
-            />
             <PlayingCard
               href="https://dama-pik.com.ua/cards/humor/gra-wstepna/"
               title="Gra wstępna"
