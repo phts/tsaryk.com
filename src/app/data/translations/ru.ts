@@ -537,6 +537,7 @@ export const ru: TranslatedStrings = {
       ${figure(video('FWiF6Kl'), 'Heroes Orchestra в Кракове, 2026 г.')}
       ${figure(video('m6qSIrk'), `${a('https://www.setlist.fm/setlist/papa-roach/2026/spodek-katowice-poland-7b72ce3c.html', 'Papa Roach')} в Катовице, 2026`)}
       ${figure(video('jWYuGBe'), `${a('https://www.setlist.fm/setlist/anneke-van-giersbergen/2026/hype-park-krakow-poland-53497759.html', 'Anneke van Giersbergen & Band')} + ${a('https://www.setlist.fm/setlist/lesoir/2026/hype-park-krakow-poland-637caa2b.html', 'Lesoir')} в Кракове, 2026`)}
+      ${figure(video('wKGA2gB'), `${a('https://www.setlist.fm/setlist/pure-reason-revolution/2026/hype-park-krakow-poland-237000af.html', 'Pure Reason Revolution')} + ${a('https://www.setlist.fm/setlist/amarok/2026/hype-park-krakow-poland-637b260b.html', 'Amarok')} в Кракове, 2026`)}
     `,
   },
   Novopolotsk: {
